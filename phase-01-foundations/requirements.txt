@@ -1,0 +1,2 @@
+# Phase 1 Python exercises
+pytest>=8.0.0

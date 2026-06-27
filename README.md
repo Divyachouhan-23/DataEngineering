@@ -8,6 +8,8 @@ A sequential roadmap to master Data Engineering — structured for the depth and
 
 ## Phase 1: Foundations (Weeks 1–4)
 
+> **Start here:** Full curriculum with theory, exercises, solutions, and assessments → **[phase-01-foundations/](./phase-01-foundations/)**
+
 ### 1.1 Programming & Computer Science Basics
 - [ ] **Python** — core syntax, OOP, error handling, virtual environments, packaging (`pip`, `poetry`)
 - [ ] **Data structures & algorithms** — arrays, hash maps, trees, graphs, sorting, BFS/DFS, Big-O complexity

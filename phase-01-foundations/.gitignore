@@ -1,0 +1,14 @@
+# Generated locally — run: bash phase-01-foundations/scripts/setup_sqlite.sh
+de_phase1.db
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Secrets
+.env
